@@ -1,0 +1,14 @@
+{
+  "line_format": "{time} | {sensor} | {type} | {src} -> {dst} | {severity}",
+  "fields": {
+    "time":     ["timestamp"],
+    "sensor":   ["sensor"],
+    "type":     ["event_type"],
+    "src":      ["src_ip"],
+    "dst":      ["dst_ip"],
+    "severity": ["severity"],
+    "outcome":  ["outcome"]
+  },
+  "high_severities": ["high", "critical"],
+  "alert_outcomes": ["alert"]
+}
